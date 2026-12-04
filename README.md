@@ -1,10 +1,3 @@
-# Integrantes
-- Ana Clara Martins Viana - RA: 233191
-- Beatriz Lopes de Almeida - RA: 281739
-- Gustavo Antônio Oliveira Mergulhão - RA: 294255
-- Mylena Santos Santana - RA: 260141
-- Thauany Eduarda dos Santos Silva - RA: 277307
-
 # Meu Ambiente
 Transformar ambientes inteligentes em experiências personalizadas, adaptando configurações às
 preferências e necessidades de cada usuário.
@@ -19,7 +12,10 @@ preferências e necessidades de cada usuário.
 - Criação e gerenciamento de banco de dados
 - Busca, edição e exclusão de dados
 - Escolha de objetivos e configuração personalizada para o ambiente
-  
+
+## Acesse o projeto
+- Protótipo no Bubble: https://projeto-meu-ambiente.bubbleapps.io/version-test
+
 ## Desenvolvimento do projeto
 
 ### Banco de dados
